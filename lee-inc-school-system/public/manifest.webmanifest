@@ -1,0 +1,9 @@
+{
+  "name": "Lee Inc. School System",
+  "short_name": "Lee Inc.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#14213d",
+  "description": "School administration and timetable management platform."
+}
